@@ -1,7 +1,7 @@
 {
   "title": "Austin's Project Tracker",
-  "updated": "2026-12-02",
-  "rev": 61,
+  "updated": "2026-12-08",
+  "rev": 62,
   "categories": [
     {
       "id": "top-priority",
@@ -1116,6 +1116,16 @@
                 "verified": "Checked .github/workflows: none build an AAB or upload to Play. android/gradle.properties has stridelab.versionCode=1 and versionName=1.0, and both can be overridden with -P.",
                 "next_step": "On your Mac, in android/, run: ./gradlew :app:bundleRelease -Pstridelab.versionCode=2 -Pstridelab.playPublicKey=<key>, using your upload keystore through keystore.properties. Then upload the AAB in Play Console, or bump versionCode in gradle.properties first if you want it committed."
               }
+            },
+            {
+              "id": "t137",
+              "text": "Override iPhone rotation lock (Portrait Orientation Lock) so recordings aren't saved upside down: detect the real device orientation (e.g. via CoreMotion) and set the video orientation accordingly, and possibly warn on screen when the preview is upside down.",
+              "done": false,
+              "notes": "",
+              "due": null,
+              "createdAt": "2026-12-08T17:56:18-05:00",
+              "updatedAt": "2026-12-08T17:56:18-05:00",
+              "transcript": "override the, the camera lock? Because I just recorded a big clip, and it had the whole thing upside down because I had my, like, camera lock, my, like, my no-flip setting on or whatever on, on the iPhone, and and for that reason it didn't flip over, and I didn't notice that it was upside down until the very end, until after I was done."
             }
           ],
           "updatedAt": "2026-11-24T19:20:00-05:00"
