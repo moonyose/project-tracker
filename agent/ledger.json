@@ -2,15 +2,6 @@
  "spent_usd": 186.0218,
  "runs": [
   {
-   "at": "2026-11-20T08:04+00:00",
-   "cost_usd": 0.3848,
-   "auth": "subscription",
-   "turns": 6,
-   "session": "02783bf5-d946-4abe-a128-4f87940ede7c",
-   "tasks": 1,
-   "run_id": "44699375093"
-  },
-  {
    "at": "2026-11-20T08:05+00:00",
    "cost_usd": 0.385,
    "auth": "subscription",
@@ -1800,7 +1791,16 @@
    "session": "26339179-7d0a-4c51-91d5-8d37ef3c6827",
    "tasks": 2,
    "run_id": "45613561191"
+  },
+  {
+   "at": "2026-12-08T23:19+00:00",
+   "cost_usd": 2.0203,
+   "auth": "subscription",
+   "turns": 5,
+   "session": "5ab879c1-fb16-46f9-aa88-9f1c57da6951",
+   "tasks": 1,
+   "run_id": "48181654947"
   }
  ],
- "subscription_notional_usd": 627.5962
+ "subscription_notional_usd": 629.6165
 }
