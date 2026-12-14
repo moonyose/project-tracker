@@ -1,6 +1,6 @@
 {
   "title": "Austin's Project Tracker",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "rev": 65,
   "categories": [
     {
@@ -45,13 +45,13 @@
             },
             {
               "id": "t4",
-              "text": "Take the GMAT (online, Dec 11, 2026 at 11:00 AM)",
+              "text": "Take the GMAT (online, Dec 30, 2026 at 11:00 AM)",
               "done": false,
               "notes": "UM Finance PhD committee (via Prof. Andrade, Nov 17 12:44 PM ET) recommends taking the GMAT or GRE. Register ASAP for a Sat Nov 28 test date. Nov 18 ~3:08 PM ET: registered and booked the GMAT Online exam for Dec 11, 2026 at 11:00 AM (150 min; Talview/mba.com confirmation in gmail-2). Log in 30 min early; reschedule/cancel online up to 24h before (fees apply).",
-              "due": "2026-12-11",
+              "due": "2026-12-30",
               "owner": "austin",
               "transcript": "Okay, can you add a to-do to register for and take the GMAT? I'm probably gonna need to take it on let's see. Is Saturday the 28th or, oh Oh, actually Friday the 27th. No, let's do. Saturday the 28th could be good.",
-              "updatedAt": "2026-11-18T20:20:00.000Z"
+              "updatedAt": "2026-12-14T18:53:04.245Z"
             }
           ],
           "updatedAt": "2026-11-17T15:46:31.000Z"
