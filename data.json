@@ -1,7 +1,7 @@
 {
   "title": "Austin's Project Tracker",
-  "updated": "2026-12-14",
-  "rev": 65,
+  "updated": "2026-12-18",
+  "rev": 66,
   "categories": [
     {
       "id": "top-priority",
@@ -2307,7 +2307,7 @@
         {
           "id": "jonathan-edwards-homes-llc",
           "name": "Jonathan Edwards Homes LLC",
-          "status": "Mercury APPROVED Oct 16 (~2:30 PM ET, checking \u2022\u20224171, savings \u2022\u20222915); Mercury IO credit card set up Oct 19 (~9:07 AM ET)",
+          "status": "Mercury APPROVED Oct 16 (~2:30 PM ET, checking \u2022\u20224171, savings \u2022\u20222915); Mercury IO credit card set up Oct 19 (~9:07 AM ET); Dec 18 ~8:50 AM ET Mercury confirmed the $6,112.85 Chase transfer landed in \u2022\u20224171, safe to close Chase (t25)",
           "tasks": [
             {
               "id": "t30",
@@ -2346,8 +2346,9 @@
               "id": "t25",
               "text": "Close Chase account",
               "done": false,
-              "notes": "Only after Chase\u2192Mercury transfer has fully cleared and balance is confirmed in Mercury. Then close the Chase account; do not close early.",
-              "due": null
+              "notes": "Dec 18 ~8:50 AM ET: Mercury emailed the Collins Park inbox that Jonathan Edwards Homes LLC received $6,112.85 from JPMORGAN CHASE via ACH into Mercury checking \u2022\u20224171 (the transfer Austin sent Dec 17 from Chase \u2022\u20229371). The transfer has landed, so it is now safe to close the Chase account (OpenAI subscription already moved off it). Chase blocks the bot's browser, so close it by phone or in the Chase app. Earlier note: Only after Chase\u2192Mercury transfer has fully cleared and balance is confirmed in Mercury. Then close the Chase account; do not close early.",
+              "due": null,
+              "updatedAt": "2026-12-18T09:25:00-05:00"
             },
             {
               "id": "t26",
@@ -2362,7 +2363,7 @@
               "id": "t32",
               "text": "Confirm Chase\u2192Mercury transfer cleared before closing Chase",
               "done": true,
-              "notes": "Verify Mercury balance; wait for ACH hold if any; then proceed to close Chase (t25).",
+              "notes": "Cleared Dec 18 ~8:50 AM ET: Mercury confirmed $6,112.85 received from JPMorgan Chase into \u2022\u20224171. Earlier note: Verify Mercury balance; wait for ACH hold if any; then proceed to close Chase (t25).",
               "due": null,
               "completedAt": "2026-11-22T17:56:36.822Z",
               "updatedAt": "2026-11-22T17:56:36.822Z"
