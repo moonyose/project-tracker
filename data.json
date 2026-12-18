@@ -2168,9 +2168,9 @@
           "tasks": [
             {
               "id": "t16",
-              "text": "Plato reading: Republic, Books 5\u20136 (Week 15, ~50 pp)",
+              "text": "Plato reading: Republic, Book 7 (Week 16, ~35 pp)",
               "done": false,
-              "notes": "Then Week 16: Republic, Book 7",
+              "notes": "Then Week 17: Republic, Books 8\u20139",
               "due": null,
               "attachments": [
                 {
@@ -2181,9 +2181,9 @@
             },
             {
               "id": "t17",
-              "text": "Torah reading: Vayigash",
+              "text": "Torah reading: Vayechi",
               "done": false,
-              "notes": "Last read Miketz",
+              "notes": "Last read Vayigash",
               "due": null,
               "attachments": [
                 {
